@@ -344,7 +344,7 @@
   Yatai_T176.jpg
   Yatai_T298.jpg
 
-### Yokohama (46 шт.)
+### Yokohama (45 шт.)
   Yokohama_ADVAN_Fleva_V701.jpg
   Yokohama_ADVAN_S_T__V802.jpg
   Yokohama_ADVAN_Sport_V105.jpg
@@ -354,7 +354,6 @@
   Yokohama_Advan_V61.jpg
   Yokohama_Advan_db_V553.jpg
   Yokohama_Aspec_A349.jpg
-  Yokohama_Avid_GT_S35.jpg
   Yokohama_BluEarth-Es_ES32.jpg
   Yokohama_BluEarth-GT_AE-51.jpg
   Yokohama_BluEarth-Van_RY55.jpg
@@ -467,5 +466,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 388
+Всего отсутствующих моделей: 387
 Брендов затронуто: 38
