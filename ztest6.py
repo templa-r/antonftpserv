@@ -115,6 +115,19 @@ BRAND_COEFFS = {
             {"diameter": 21, "value": 1600},
         ],
     },
+        "gislaved": {
+        "default": 0.915,
+        "diameter_ranges": [
+            {"min": 13, "max": 14, "value": 700},
+            {"diameter": 15, "value": 800},
+            {"diameter": 16, "value": 1000},
+            {"diameter": 17, "value": 1100},
+            {"diameter": 18, "value": 1300},
+            {"diameter": 19, "value": 1400},
+            {"diameter": 20, "value": 1500},
+            {"diameter": 21, "value": 1600},
+        ],
+    },
     "laufenn": 0.985,
     "bridgestone": 0.965,
 
