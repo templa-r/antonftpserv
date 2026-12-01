@@ -25,8 +25,10 @@
 ### Credo (1 шт.)
   Credo_SUNMODE_SUV.jpg
 
-### Gislaved (4 шт.)
+### Gislaved (6 шт.)
   Gislaved_ArcticControl.jpg
+  Gislaved_One_C.jpg
+  Gislaved_One_HT.jpg
   Gislaved_One_W.jpg
   Gislaved_TerraControl_ATR.jpg
   Gislaved_VanControl_Arctic.jpg
@@ -61,7 +63,7 @@
 ### Kumho (1 шт.)
   Kumho_eco_Solus_KL21.jpg
 
-### MAXXIS (49 шт.)
+### MAXXIS (48 шт.)
   MAXXIS_AT-781.jpg
   MAXXIS_Arctic_Trekker_SP-02.jpg
   MAXXIS_Bighorn_MT-762.jpg
@@ -97,7 +99,6 @@
   MAXXIS_Trepador_M8060.jpg
   MAXXIS_UM968.jpg
   MAXXIS_UR279.jpg
-  MAXXIS_UR288.jpg
   MAXXIS_VS-01.jpg
   MAXXIS_Vansmart_MCV3_.jpg
   MAXXIS_Vansmart_Snow_WL2.jpg
@@ -181,9 +182,6 @@
   Nexen_Winguard_Winspike_SUV_WS62.jpg
   Nexen_Winguard_ice.jpg
   Nexen_Winguard_ice_Plus.jpg
-
-### Nitto (1 шт.)
-  Nitto_SN3.jpg
 
 ### Nokian (1 шт.)
   Nokian_Hakkapeliitta_10.jpg
@@ -468,4 +466,4 @@
 
 ============================================================
 Всего отсутствующих моделей: 388
-Брендов затронуто: 38
+Брендов затронуто: 37
