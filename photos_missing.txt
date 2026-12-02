@@ -33,10 +33,9 @@
   Gislaved_TerraControl_ATR.jpg
   Gislaved_VanControl_Arctic.jpg
 
-### Goodyear (3 шт.)
+### Goodyear (2 шт.)
   Goodyear_Eagle_F1_Asymmetric_SUV_AT.jpg
   Goodyear_EfficientGrip_2_SUV.jpg
-  Goodyear_Wrangler_All-Terrain_Adventure.jpg
 
 ### Hankook (3 шт.)
   Hankook_Winter_i_cept_evo3_W330.jpg
@@ -182,6 +181,9 @@
   Nexen_Winguard_Winspike_SUV_WS62.jpg
   Nexen_Winguard_ice.jpg
   Nexen_Winguard_ice_Plus.jpg
+
+### Nitto (1 шт.)
+  Nitto_SN3.jpg
 
 ### Nokian (1 шт.)
   Nokian_Hakkapeliitta_10.jpg
@@ -352,6 +354,7 @@
   Yokohama_Advan_V61.jpg
   Yokohama_Advan_db_V553.jpg
   Yokohama_Aspec_A349.jpg
+  Yokohama_Avid_GT_S35.jpg
   Yokohama_BluEarth-Es_ES32.jpg
   Yokohama_BluEarth-GT_AE-51.jpg
   Yokohama_BluEarth-Van_RY55.jpg
@@ -367,7 +370,6 @@
   Yokohama_Geolandar_CV_4S_G061.jpg
   Yokohama_Geolandar_CV_G058.jpg
   Yokohama_Geolandar_G033.jpg
-  Yokohama_Geolandar_G31A.jpg
   Yokohama_Geolandar_G902.jpg
   Yokohama_Geolandar_G91A.jpg
   Yokohama_Geolandar_G91F.jpg
@@ -400,7 +402,7 @@
 ### ВОЛШЗ (1 шт.)
   ВОЛШЗ_Ф-2АД.jpg
 
-### Кама (47 шт.)
+### Кама (46 шт.)
   Кама_218.jpg
   Кама_243.jpg
   Кама_312.jpg
@@ -443,15 +445,13 @@
   Кама_НК-241_GRANT.jpg
   Кама_НК-242.jpg
   Кама_НК-245.jpg
-  Кама_НК-431.jpg
   Кама_НК-531.jpg
   Кама_НК-532.jpg
   Кама_НК-534.jpg
   Кама_О-40БМ.jpg
 
-### ОШЗ (10 шт.)
+### ОШЗ (9 шт.)
   ОШЗ_ВИ-244.jpg
-  ОШЗ_И-281.jpg
   ОШЗ_ИК-6АМО.jpg
   ОШЗ_ИН-142Б-1.jpg
   ОШЗ_О-164.jpg
@@ -461,9 +461,6 @@
   ОШЗ_ОИ-73Б.jpg
   ОШЗ_У-2.jpg
 
-### ЯШЗ (1 шт.)
-  ЯШЗ_Я-467.jpg
-
 ============================================================
-Всего отсутствующих моделей: 388
+Всего отсутствующих моделей: 385
 Брендов затронуто: 37
