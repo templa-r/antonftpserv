@@ -2,16 +2,18 @@
 Формат: Бренд_Модель.jpg (без размеров)
 ============================================================
 
-### AMBERSTONE (12 шт.)
+### AMBERSTONE (14 шт.)
   AMBERSTONE_300.jpg
   AMBERSTONE_308.jpg
   AMBERSTONE_339.jpg
   AMBERSTONE_366.jpg
+  AMBERSTONE_386.jpg
   AMBERSTONE_396.jpg
   AMBERSTONE_397.jpg
   AMBERSTONE_600.jpg
   AMBERSTONE_660.jpg
   AMBERSTONE_706.jpg
+  AMBERSTONE_755.jpg
   AMBERSTONE_766.jpg
   AMBERSTONE_785.jpg
   AMBERSTONE_886.jpg
@@ -22,7 +24,8 @@
 ### Cordiant (1 шт.)
   Cordiant_FR-1.jpg
 
-### Credo (1 шт.)
+### Credo (2 шт.)
+  Credo_SUNMODE.jpg
   Credo_SUNMODE_SUV.jpg
 
 ### Gislaved (6 шт.)
@@ -462,5 +465,5 @@
   ОШЗ_У-2.jpg
 
 ============================================================
-Всего отсутствующих моделей: 385
+Всего отсутствующих моделей: 388
 Брендов затронуто: 37
