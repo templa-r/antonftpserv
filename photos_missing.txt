@@ -36,11 +36,13 @@
   Gislaved_TerraControl_ATR.jpg
   Gislaved_VanControl_Arctic.jpg
 
-### Goodyear (2 шт.)
+### Goodyear (3 шт.)
   Goodyear_Eagle_F1_Asymmetric_SUV_AT.jpg
   Goodyear_EfficientGrip_2_SUV.jpg
+  Goodyear_Wrangler_All-Terrain_Adventure.jpg
 
-### Hankook (3 шт.)
+### Hankook (4 шт.)
+  Hankook_Ventus_S1_evo2_K117.jpg
   Hankook_Winter_i_cept_evo3_W330.jpg
   Hankook_iON_GT_SUV_IK41A.jpg
   Hankook_iON_evo_SUV_IK01A.jpg
@@ -347,7 +349,7 @@
   Yatai_T176.jpg
   Yatai_T298.jpg
 
-### Yokohama (45 шт.)
+### Yokohama (44 шт.)
   Yokohama_ADVAN_Fleva_V701.jpg
   Yokohama_ADVAN_S_T__V802.jpg
   Yokohama_ADVAN_Sport_V105.jpg
@@ -376,7 +378,6 @@
   Yokohama_Geolandar_G902.jpg
   Yokohama_Geolandar_G91A.jpg
   Yokohama_Geolandar_G91F.jpg
-  Yokohama_Geolandar_G94BV.jpg
   Yokohama_Geolandar_G94CV.jpg
   Yokohama_Geolandar_G95A.jpg
   Yokohama_Geolandar_H_T_G056.jpg
@@ -464,6 +465,9 @@
   ОШЗ_ОИ-73Б.jpg
   ОШЗ_У-2.jpg
 
+### ЯШЗ (1 шт.)
+  ЯШЗ_Я-467.jpg
+
 ============================================================
-Всего отсутствующих моделей: 388
-Брендов затронуто: 37
+Всего отсутствующих моделей: 390
+Брендов затронуто: 38
