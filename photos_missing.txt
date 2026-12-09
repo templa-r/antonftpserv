@@ -21,7 +21,8 @@
 ### Continental (1 шт.)
   Continental_ContiSportContact_5P.jpg
 
-### Cordiant (1 шт.)
+### Cordiant (2 шт.)
+  Cordiant_All_Terrain_2.jpg
   Cordiant_FR-1.jpg
 
 ### Credo (2 шт.)
@@ -406,7 +407,7 @@
 ### ВОЛШЗ (1 шт.)
   ВОЛШЗ_Ф-2АД.jpg
 
-### Кама (46 шт.)
+### Кама (45 шт.)
   Кама_218.jpg
   Кама_243.jpg
   Кама_312.jpg
@@ -451,7 +452,6 @@
   Кама_НК-245.jpg
   Кама_НК-531.jpg
   Кама_НК-532.jpg
-  Кама_НК-534.jpg
   Кама_О-40БМ.jpg
 
 ### ОШЗ (9 шт.)
