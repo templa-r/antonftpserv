@@ -2,7 +2,7 @@
 Формат: Бренд_Модель.jpg (без размеров)
 ============================================================
 
-### AMBERSTONE (14 шт.)
+### AMBERSTONE (15 шт.)
   AMBERSTONE_300.jpg
   AMBERSTONE_308.jpg
   AMBERSTONE_339.jpg
@@ -11,6 +11,7 @@
   AMBERSTONE_396.jpg
   AMBERSTONE_397.jpg
   AMBERSTONE_600.jpg
+  AMBERSTONE_607.jpg
   AMBERSTONE_660.jpg
   AMBERSTONE_706.jpg
   AMBERSTONE_755.jpg
@@ -272,7 +273,7 @@
   Roadmarch_Winter_X_Pro_999.jpg
   Roadmarch_Winter_X_Pro_Studs_77.jpg
 
-### Sailun (14 шт.)
+### Sailun (15 шт.)
   Sailun_Atrezzo_Elite.jpg
   Sailun_Atrezzo_SVR_LX.jpg
   Sailun_Atrezzo_ZSR.jpg
@@ -285,6 +286,7 @@
   Sailun_Ice_Blazer_Alpine_EVO1.jpg
   Sailun_Ice_Blazer_Arctic.jpg
   Sailun_Ice_Blazer_Arctic_EVO.jpg
+  Sailun_Ice_Blazer_WST2.jpg
   Sailun_Ice_Blazer_WST3.jpg
   Sailun_Terramax_CVR.jpg
 
@@ -469,5 +471,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 390
+Всего отсутствующих моделей: 392
 Брендов затронуто: 38
