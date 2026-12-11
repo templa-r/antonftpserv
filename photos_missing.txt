@@ -19,8 +19,9 @@
   AMBERSTONE_785.jpg
   AMBERSTONE_886.jpg
 
-### Continental (1 шт.)
+### Continental (2 шт.)
   Continental_ContiSportContact_5P.jpg
+  Continental_VikingContact_7.jpg
 
 ### Cordiant (2 шт.)
   Cordiant_All_Terrain_2.jpg
@@ -471,5 +472,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 392
+Всего отсутствующих моделей: 393
 Брендов затронуто: 38
