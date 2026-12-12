@@ -2,7 +2,7 @@
 Формат: Бренд_Модель.jpg (без размеров)
 ============================================================
 
-### AMBERSTONE (15 шт.)
+### AMBERSTONE (14 шт.)
   AMBERSTONE_300.jpg
   AMBERSTONE_308.jpg
   AMBERSTONE_339.jpg
@@ -15,7 +15,6 @@
   AMBERSTONE_660.jpg
   AMBERSTONE_706.jpg
   AMBERSTONE_755.jpg
-  AMBERSTONE_766.jpg
   AMBERSTONE_785.jpg
   AMBERSTONE_886.jpg
 
@@ -303,12 +302,11 @@
   Three-A_T176.jpg
   Three-A_T276_.jpg
 
-### Torero (7 шт.)
+### Torero (6 шт.)
   Torero_MP30.jpg
   Torero_MP47.jpg
   Torero_MP82.jpg
   Torero_MPS125.jpg
-  Torero_MPS330.jpg
   Torero_MPS500.jpg
   Torero_MPS530.jpg
 
@@ -472,5 +470,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 393
+Всего отсутствующих моделей: 391
 Брендов затронуто: 38
