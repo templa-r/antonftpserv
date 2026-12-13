@@ -351,7 +351,7 @@
   Yatai_T176.jpg
   Yatai_T298.jpg
 
-### Yokohama (44 шт.)
+### Yokohama (43 шт.)
   Yokohama_ADVAN_Fleva_V701.jpg
   Yokohama_ADVAN_S_T__V802.jpg
   Yokohama_ADVAN_Sport_V105.jpg
@@ -380,7 +380,6 @@
   Yokohama_Geolandar_G902.jpg
   Yokohama_Geolandar_G91A.jpg
   Yokohama_Geolandar_G91F.jpg
-  Yokohama_Geolandar_G94CV.jpg
   Yokohama_Geolandar_G95A.jpg
   Yokohama_Geolandar_H_T_G056.jpg
   Yokohama_Geolandar_I_T-S_G073.jpg
@@ -470,5 +469,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 391
+Всего отсутствующих моделей: 390
 Брендов затронуто: 38
