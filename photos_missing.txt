@@ -49,7 +49,7 @@
   Hankook_iON_GT_SUV_IK41A.jpg
   Hankook_iON_evo_SUV_IK01A.jpg
 
-### Ikon (15 шт.)
+### Ikon (17 шт.)
   Ikon_Autograph_Eco_C4.jpg
   Ikon_Autograph_Ice_9.jpg
   Ikon_Autograph_Ice_9_SUV.jpg
@@ -59,15 +59,20 @@
   Ikon_Autograph_Snow_C4.jpg
   Ikon_Autograph_Ultra_2_SUV.jpg
   Ikon_Autograph_Ultra_5.jpg
+  Ikon_Autograph_Ultra_5_SUV.jpg
   Ikon_Character_Ice_C2.jpg
   Ikon_Character_Snow_2.jpg
   Ikon_Character_Snow_2_SUV.jpg
   Ikon_Character_Ultra_2.jpg
+  Ikon_Character_Ultra_2_SUV.jpg
   Ikon_Ikon_Nordman_C.jpg
   Ikon_Magnetar_A_T.jpg
 
 ### Kumho (1 шт.)
   Kumho_eco_Solus_KL21.jpg
+
+### Laufenn (1 шт.)
+  Laufenn_i-Fit_LW31.jpg
 
 ### MAXXIS (48 шт.)
   MAXXIS_AT-781.jpg
@@ -302,11 +307,12 @@
   Three-A_T176.jpg
   Three-A_T276_.jpg
 
-### Torero (6 шт.)
+### Torero (7 шт.)
   Torero_MP30.jpg
   Torero_MP47.jpg
   Torero_MP82.jpg
   Torero_MPS125.jpg
+  Torero_MPS330.jpg
   Torero_MPS500.jpg
   Torero_MPS530.jpg
 
@@ -407,7 +413,7 @@
 ### ВОЛШЗ (1 шт.)
   ВОЛШЗ_Ф-2АД.jpg
 
-### Кама (45 шт.)
+### Кама (46 шт.)
   Кама_218.jpg
   Кама_243.jpg
   Кама_312.jpg
@@ -452,6 +458,7 @@
   Кама_НК-245.jpg
   Кама_НК-531.jpg
   Кама_НК-532.jpg
+  Кама_НК-534.jpg
   Кама_О-40БМ.jpg
 
 ### ОШЗ (9 шт.)
@@ -469,5 +476,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 390
-Брендов затронуто: 38
+Всего отсутствующих моделей: 395
+Брендов затронуто: 39
