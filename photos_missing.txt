@@ -278,13 +278,14 @@
   Roadmarch_Winter_X_Pro_999.jpg
   Roadmarch_Winter_X_Pro_Studs_77.jpg
 
-### Sailun (15 шт.)
+### Sailun (16 шт.)
   Sailun_Atrezzo_Elite.jpg
   Sailun_Atrezzo_SVR_LX.jpg
   Sailun_Atrezzo_ZSR.jpg
   Sailun_Atrezzo_ZSR2.jpg
   Sailun_Atrezzo_ZSR_SUV.jpg
   Sailun_Commercio_4_Seasons.jpg
+  Sailun_Commercio_Ice.jpg
   Sailun_Endure_WSL1.jpg
   Sailun_Erange_Premium.jpg
   Sailun_Ice_Blazer_Alpine_.jpg
@@ -307,12 +308,11 @@
   Three-A_T176.jpg
   Three-A_T276_.jpg
 
-### Torero (7 шт.)
+### Torero (6 шт.)
   Torero_MP30.jpg
   Torero_MP47.jpg
   Torero_MP82.jpg
   Torero_MPS125.jpg
-  Torero_MPS330.jpg
   Torero_MPS500.jpg
   Torero_MPS530.jpg
 
@@ -413,7 +413,7 @@
 ### ВОЛШЗ (1 шт.)
   ВОЛШЗ_Ф-2АД.jpg
 
-### Кама (46 шт.)
+### Кама (45 шт.)
   Кама_218.jpg
   Кама_243.jpg
   Кама_312.jpg
@@ -458,7 +458,6 @@
   Кама_НК-245.jpg
   Кама_НК-531.jpg
   Кама_НК-532.jpg
-  Кама_НК-534.jpg
   Кама_О-40БМ.jpg
 
 ### ОШЗ (9 шт.)
@@ -476,5 +475,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 395
+Всего отсутствующих моделей: 394
 Брендов затронуто: 39
