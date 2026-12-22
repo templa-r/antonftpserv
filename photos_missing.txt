@@ -136,7 +136,7 @@
   Massimo_Velocita_U1.jpg
   Massimo_Vitto_SUV.jpg
 
-### Michelin (15 шт.)
+### Michelin (14 шт.)
   Michelin_E-Primacy.jpg
   Michelin_E-Primacy_S1.jpg
   Michelin_Latitude_Cross.jpg
@@ -151,7 +151,6 @@
   Michelin_Pilot_Super_Sport.jpg
   Michelin_Primacy_3.jpg
   Michelin_Primacy_4_.jpg
-  Michelin_X-Ice_North_4_SUV.jpg
 
 ### NORTEC (1 шт.)
   NORTEC_И-111А.jpg
@@ -272,11 +271,10 @@
   Roadcruza_RA8000.jpg
   Roadcruza_Thruster.jpg
 
-### Roadmarch (4 шт.)
+### Roadmarch (3 шт.)
   Roadmarch_Snow_Rover_868.jpg
   Roadmarch_Winter_X_Pro_888.jpg
   Roadmarch_Winter_X_Pro_999.jpg
-  Roadmarch_Winter_X_Pro_Studs_77.jpg
 
 ### Sailun (16 шт.)
   Sailun_Atrezzo_Elite.jpg
@@ -411,7 +409,7 @@
 ### ВОЛШЗ (1 шт.)
   ВОЛШЗ_Ф-2АД.jpg
 
-### Кама (44 шт.)
+### Кама (45 шт.)
   Кама_218.jpg
   Кама_243.jpg
   Кама_312.jpg
@@ -455,6 +453,7 @@
   Кама_НК-245.jpg
   Кама_НК-531.jpg
   Кама_НК-532.jpg
+  Кама_НК-534.jpg
   Кама_О-40БМ.jpg
 
 ### ОШЗ (10 шт.)
@@ -473,5 +472,5 @@
   ЯШЗ_Я-467.jpg
 
 ============================================================
-Всего отсутствующих моделей: 392
+Всего отсутствующих моделей: 391
 Брендов затронуто: 39
