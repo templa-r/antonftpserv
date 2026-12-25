@@ -271,10 +271,11 @@
   Roadcruza_RA8000.jpg
   Roadcruza_Thruster.jpg
 
-### Roadmarch (3 шт.)
+### Roadmarch (4 шт.)
   Roadmarch_Snow_Rover_868.jpg
   Roadmarch_Winter_X_Pro_888.jpg
   Roadmarch_Winter_X_Pro_999.jpg
+  Roadmarch_Winter_X_Pro_Studs_77.jpg
 
 ### Sailun (16 шт.)
   Sailun_Atrezzo_Elite.jpg
@@ -302,9 +303,8 @@
   Sonix_L-Zeal_56.jpg
   Sonix_PRIMEMASTER_A_T.jpg
 
-### Three-A (2 шт.)
+### Three-A (1 шт.)
   Three-A_T176.jpg
-  Three-A_T276_.jpg
 
 ### Torero (6 шт.)
   Torero_MP30.jpg
